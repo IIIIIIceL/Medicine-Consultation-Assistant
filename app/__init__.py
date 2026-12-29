@@ -1,0 +1,1 @@
+"""Medication Consultation Assistant package."""

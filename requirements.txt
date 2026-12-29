@@ -1,0 +1,2 @@
+# Initial scaffold uses only the Python standard library.
+# Add dependencies when their modules are implemented.
