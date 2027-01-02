@@ -16,3 +16,6 @@ data/index/*
 !data/index/.gitkeep
 *.db
 *.sqlite3
+学习/
+docs/
+.docqa/
